@@ -110,8 +110,6 @@ Desenvolver um sistema de inteligência artificial que, utilizando técnicas de 
 • Disponibilização do sistema para ONGs, zoológicos e centros de pesquisa.<br><br>
 
 ## **Stakeholders Principais:**<br>
-• Gabriel de Vargas Santin (Estudante/Desenvolvedor).<br>
-• João Curtarelli Benini (Estudante/Desenvolvedor).<br>
 • Universidade Comunitária da Região de Chapecó (UNOCHAPECÓ).<br>
 • ONGs de proteção a animais.<br>
 • Zoológicos.<br>
@@ -475,21 +473,3 @@ O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki
 
 <br><br>
 
-## Documento de Gerenciamento de Aquisições<br><br>
-### Objetivo
-Este documento estabelece o plano para a seleção de fornecedores, controle de contratos e gestão de aquisições necessárias ao sucesso do projeto. O objetivo é garantir que todos os recursos externos sejam obtidos de maneira eficiente e econômica, respeitando os prazos e o orçamento do projeto.<br><br>
-### Seleção de Fornecedores<br><br>
-Critérios de Seleção:<br><br>
-
-Custo-benefício: Fornecedores com preços competitivos e comprovada eficiência.<br>
-Qualidade do serviço: Fornecedores que já possuem boa reputação no mercado, com histórico positivo e certificações relevantes.<br>
-Prazos de entrega: Capacidade de atender aos prazos exigidos pelo cronograma do projeto.<br>
-Flexibilidade: Fornecedores com opções de escalabilidade, especialmente em serviços de nuvem e licenciamento de ferramentas.<br>
-Suporte técnico: Fornecedores que oferecem suporte técnico durante a vigência do contrato.<br><br>
-Processo de Seleção:<br><br>
-
-Pesquisa de Mercado: Pesquisa inicial para levantamento de possíveis fornecedores para cada item de aquisição.<br>
-Solicitação de Propostas (RFP): Envio de RFPs para fornecedores qualificados, solicitando informações detalhadas sobre custos, prazos e serviços oferecidos.<br>
-Avaliação de Propostas: Avaliação das propostas com base nos critérios de seleção definidos.<br>
-Negociação: Negociação de termos e condições para garantir contratos favoráveis ao projeto.<br>
-Decisão: Seleção final do fornecedor com base na melhor proposta (custo, qualidade e flexibilidade).<br>
