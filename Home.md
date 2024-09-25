@@ -1,5 +1,5 @@
 ## EAP/WBS<br>
-![Imagem EAP](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/EAP.png)
+![Imagem EAP](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/EAP_2.png)
 
 <table border="1">
     <tr>
@@ -126,7 +126,81 @@ Integração com servidores em nuvem e sistemas externos, finalização da entre
 O projeto seguirá uma abordagem ágil, permitindo ajustes contínuos e melhorias conforme o desenvolvimento avança. A metodologia será baseada em sprints curtos, com entregas incrementais de funcionalidades, usando ferramentas de colaboração como o Trello para o gerenciamento de tarefas e GitHub para controle de versão. Revisões constantes serão realizadas junto aos stakeholders, garantindo alinhamento com as necessidades das ONGs e centros de pesquisa.<br><br>
 
 ## **Tabela para Gerenciamento de Riscos**<br>
-![Tabela Gerenciamento de Risco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/TabelaGerRisco.png)<br><br>
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Risco</th>
+        <th>Probabilidade</th>
+        <th>Impacto</th>
+        <th>Estratégia de Resposta</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Dificuldade em obter dados de qualidade (imagens e características)</td>
+        <td>Alta</td>
+        <td>Alto</td>
+        <td>Firmar parcerias com ONGs, zoológicos e centros de pesquisa para coleta de dados.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Reconhecimento incorreto de espécies ou baixa acurácia</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Realizar testes extensivos com dados diversos e ajustar os algoritmos de IA conforme necessário.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Custos elevados com armazenamento de dados em nuvem</td>
+        <td>Média</td>
+        <td>Médio</td>
+        <td>Utilizar servidores com escalabilidade para evitar desperdício de recursos em fases iniciais.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Falhas de integração com APIs ou sistemas externos</td>
+        <td>Baixa</td>
+        <td>Médio</td>
+        <td>Garantir testes de compatibilidade e desenvolver uma documentação clara para as integrações.</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Atrasos no cronograma devido a problemas técnicos</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Adotar uma metodologia ágil com sprints curtos e revisões constantes para ajustes imediatos.</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Resistência de stakeholders na adoção da tecnologia</td>
+        <td>Baixa</td>
+        <td>Médio</td>
+        <td>Prover treinamentos e demonstrar os benefícios do sistema através de workshops e tutoriais.</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Problemas na infraestrutura local para desenvolvimento</td>
+        <td>Média</td>
+        <td>Médio</td>
+        <td>Investir em infraestrutura mínima adequada e fazer uso de recursos em nuvem para testes pesados.</td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Problemas de segurança e privacidade no armazenamento de dados sensíveis</td>
+        <td>Baixa</td>
+        <td>Alto</td>
+        <td>Implementar protocolos de segurança rigorosos e encriptação de dados armazenados e trafegados.</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Falta de especialistas técnicos disponíveis para suporte e consultoria</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Criar uma rede de contatos com especialistas e consultores técnicos essenciais para o projeto.</td>
+    </tr>
+</table>
+
+
+<br><br>
 
 ## 1. Estimativa Inicial de Custos:<br><br>
 
