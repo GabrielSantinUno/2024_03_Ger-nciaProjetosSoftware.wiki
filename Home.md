@@ -9,78 +9,91 @@
         <th>Nome</th>
         <th>Descrição</th>
         <th>Responsável</th>
+        <th>Duração (em horas)</th>
     </tr>
     <tr>
         <td>1</td>
         <td>Projeto de uma IA para reconhecimento de animais</td>
         <td>Projeto focado na criação de uma Inteligência Artificial capaz de reconhecer diferentes espécies de animais a partir de dados coletados.</td>
         <td>Gabriel Santin</td>
+        <td>1</td>
     </tr>
     <tr>
         <td>1.1</td>
         <td>Planejamento e gestão do projeto</td>
         <td>Envolve a definição de escopo, planejamento de recursos e criação de um cronograma para a execução do projeto.</td>
         <td>Gabriel Santin</td>
+        <td>4</td>
     </tr>
     <tr>
         <td>1.1.1</td>
         <td>Definição de Escopo e Objetivos</td>
         <td>Estabelecimento dos objetivos do projeto e definição clara do escopo para garantir que todas as partes interessadas estejam alinhadas.</td>
         <td>Gabriel Santin</td>
+        <td>6</td>
     </tr>
     <tr>
         <td>1.1.2</td>
         <td>Planejamento de Recursos</td>
         <td>Identificação e alocação dos recursos necessários, incluindo equipe, tecnologia e orçamento, para a execução do projeto.</td>
         <td>Gabriel Santin</td>
+        <td>4</td>
     </tr>
     <tr>
         <td>1.1.3</td>
         <td>Cronograma do Projeto</td>
         <td>Desenvolvimento de um cronograma detalhado que delineia as etapas do projeto, prazos e marcos importantes.</td>
         <td>Gabriel Santin</td>
+        <td>2</td>
     </tr>
     <tr>
         <td>1.2</td>
         <td>Coleta e preparação de dados</td>
         <td>Fase dedicada à identificação, coleta, limpeza, pré-processamento e armazenamento dos dados necessários para treinar a IA.</td>
         <td>Gabriel Santin</td>
+        <td>60</td>
     </tr>
     <tr>
         <td>1.2.1</td>
         <td>Identificação de Fontes de Dados</td>
         <td>Pesquisa e identificação das fontes de dados adequadas para o projeto.</td>
         <td>João Curtarelli</td>
+        <td>20</td>
     </tr>
     <tr>
         <td>1.2.1.1</td>
         <td>Coleta de Dados</td>
         <td>Processo de coleta dos dados identificados nas fontes relevantes.</td>
         <td>João Curtarelli</td>
+        <td>20</td>
     </tr>
     <tr>
         <td>1.2.1.2</td>
         <td>Limpeza e Pré-processamento de Dados</td>
         <td>Remoção de ruídos, tratamento de dados faltantes e transformação dos dados brutos em um formato adequado para análise.</td>
         <td>João Curtarelli</td>
+        <td>80</td>
     </tr>
     <tr>
         <td>1.2.1.3</td>
         <td>Armazenamento de Dados</td>
         <td>Armazenamento seguro e eficiente dos dados coletados e processados.</td>
         <td>João Curtarelli</td>
+        <td>60</td>
     </tr>
     <tr>
         <td>1.3</td>
         <td>Desenvolvimento do Modelo de IA</td>
         <td>Envolve a criação, treinamento e ajuste do modelo de IA para garantir que ele seja capaz de reconhecer animais com precisão.</td>
         <td>Gabriel Santin</td>
+        <td>400</td>
     </tr>
     <tr>
         <td>1.3.1</td>
         <td>Implementação de Algoritmos</td>
         <td>Desenvolvimento e implementação dos algoritmos necessários para o funcionamento da IA.</td>
         <td>João Curtarelli</td>
+        <td>320</td>
     </tr>
 </table>
 
