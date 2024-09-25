@@ -110,6 +110,8 @@ Desenvolver um sistema de inteligência artificial que, utilizando técnicas de 
 • Disponibilização do sistema para ONGs, zoológicos e centros de pesquisa.<br><br>
 
 ## **Stakeholders Principais:**<br>
+• Gabriel de Vargas Santin (Desenvolvedor/Investidor).<br>
+• João Vitor Curtarelli Benini (Desenvolvedor/Investidor).<br>
 • Universidade Comunitária da Região de Chapecó (UNOCHAPECÓ).<br>
 • ONGs de proteção a animais.<br>
 • Zoológicos.<br>
@@ -117,7 +119,7 @@ Desenvolver um sistema de inteligência artificial que, utilizando técnicas de 
 **Recursos Estimados:**<br>
 • Ferramentas de desenvolvimento (Lucidchart, Planilhas Google, e software de IA).<br>
 • Computadores e infraestrutura para testes e desenvolvimento.<br>
-• Servidores em nuvem para armazenamento de dados, com estimativa de custos mensais de R$ 500 a R$ 1.000 para servidores básicos e até R$ 5.000 para servidores avançados de grande capacidade.<br>
+• Servidores em nuvem para armazenamento de dados, com estimativa de custos mensais iniciais pensando em um servidor básico de R$ 1.000 mensais e ao ser necessário elevar a capacidade tendo um servidor mais avançado de R$ 5.000 mensais (Ambos valores partindo de estimativas).<br>
 • Equipe técnica de suporte ao desenvolvimento e operação do sistema.<br><br>
 ## **Cronograma:**<br>
 ### **1. Planejamento e design da IA** (30 dias):
@@ -219,7 +221,7 @@ O projeto seguirá uma abordagem ágil, permitindo ajustes contínuos e melhoria
 
 ### Servidores em nuvem:<br>
 Armazenamento de dados e processamento da IA.<br>
-Custo estimado: R$ 500 a R$ 1.000/mês (básico) ou até R$ 5.000/mês (avançado).<br><br>
+Custo estimado: Estimativa de R$ 1.000/mês (básico) ou até R$ 5.000/mês (avançado).<br><br>
 
 ### Ferramentas de desenvolvimento:<br>
 Uso de Lucidchart, Planilhas Google e software de IA.<br>
@@ -227,15 +229,15 @@ Sem custos adicionais significativos (já incluído no ambiente institucional).<
 
 ### Infraestrutura:<br>
 Computadores e rede para desenvolvimento e testes.<br>
-Custo estimado: R$ 1.500 a R$ 3.000 (compra/manutenção de equipamentos).<br><br>
+Custo estimado: Estimativa de R$ 3.000 (compra/manutenção de equipamentos).<br><br>
 
 ### Equipe técnica:<br>
 Suporte ao desenvolvimento e operação.<br>
-Custo estimado: R$ 2.000 a R$ 5.000.<br><br>
+Custo estimado: Estimativa de R$ 5.000.<br><br>
 
 ### Custos de integração com APIs:<br>
 Desenvolvimento de integrações com sistemas externos.<br>
-Custo estimado: R$ 500 a R$ 2.000 (caso haja necessidade de APIs pagas).<br><br>
+Custo estimado: Estimativa de R$ 1.000 (caso haja necessidade de APIs pagas).<br><br>
 
 ### Treinamento e workshops:<br>
 Capacitação dos usuários e stakeholders.<br>
@@ -243,12 +245,12 @@ Custo estimado: R$ 1.000 (eventuais treinamentos).<br><br>
 
 ### Segurança e privacidade de dados:<br>
 Implementação de protocolos de segurança e criptografia.<br>
-Custo estimado: R$ 500 a R$ 1.500 (soluções de segurança).<br><br>
+Custo estimado: R$ 500 (soluções de segurança).<br><br>
 
 ## Total estimado de custos:<br><br>
 
-Cenário Básico: R$ 5.000 a R$ 10.000 (por projeto).<br>
-Cenário Avançado: R$ 12.000 a R$ 15.000 (com servidores avançados e maior necessidade de integração).<br><br>
+Cenário Básico: Estimativa de R$ 5.000 (por projeto).<br>
+Cenário Avançado: Estimativa de R$ 12.000 (com servidores avançados e maior necessidade de integração).<br><br>
 
 ## 2. Distribuição por Fase do Projeto:<br><br>
 
@@ -256,16 +258,16 @@ Cenário Avançado: R$ 12.000 a R$ 15.000 (com servidores avançados e maior nec
 Custo estimado: R$ 1.000 (infraestrutura e ferramentas).<br><br>
 
 ### Desenvolvimento do Sistema de Reconhecimento (60 dias):<br>
-Custo estimado: R$ 4.000 a R$ 6.000 (servidores e equipe técnica).<br><br>
+Custo estimado: R$ 6.000 (servidores e equipe técnica, incluindo pagamentos para responsáveis técnicos).<br><br>
 
 ### Testes e Validação (30 dias):<br>
-Custo estimado: R$ 1.000 a R$ 2.000 (testes e ajustes técnicos).<br><br>
+Custo estimado: R$ 3.000 (testes e ajustes técnicos, incluindo pagamentos para responsáveis técnicos).<br><br>
 
 ### Desenvolvimento da Interface (45 dias):<br>
-Custo estimado: R$ 1.000 a R$ 2.000 (ferramentas e equipe técnica).<br><br>
+Custo estimado: R$ 4.000 (ferramentas e equipe técnica, incluindo pagamentos para responsáveis técnicos).<br><br>
 
 ### Integração e Entrega Final (20 dias):<br>
-Custo estimado: R$ 2.000 a R$ 3.000 (servidores e integração de APIs).<br><br>
+Custo estimado: R$ 3.000 (servidores e integração de APIs).<br><br>
 
 ## 3. Revisão e Monitoramento:<br><br>
 
