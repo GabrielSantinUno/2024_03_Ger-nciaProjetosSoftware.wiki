@@ -123,6 +123,6 @@ Custo estimado: R$ 1.000 a R$ 2.000 (ferramentas e equipe técnica).<br><br>
 Integração e Entrega Final (20 dias):<br>
 Custo estimado: R$ 2.000 a R$ 3.000 (servidores e integração de APIs).<br><br>
 
-4. Revisão e Monitoramento:<br><br>
+3. Revisão e Monitoramento:<br><br>
 
 A cada sprint (período de 2 a 4 semanas), o progresso será revisado e os custos comparados com o orçamento previsto. Ajustes serão realizados conforme necessário, priorizando o uso eficiente dos recursos em nuvem e otimizando o desenvolvimento da IA.<br><br>
