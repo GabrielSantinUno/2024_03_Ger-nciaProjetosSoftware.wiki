@@ -307,7 +307,81 @@ João Benini e Gabriel usarão o GitHub para controle de versão e revisões de 
 O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br><br>
 
 ## Atualização da Tabela de Risco<br><br>
-![AtzTabRisco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/AtzTabRisco.png)<br><br>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Risco</th>
+        <th>Probabilidade</th>
+        <th>Impacto</th>
+        <th>Resposta Detalhada</th>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>Dificuldade em obter dados de qualidade (imagens e características)</td>
+        <td>Alta</td>
+        <td>Alto</td>
+        <td>Resposta: Estabelecer parcerias com ONGs, zoológicos e centros de pesquisa para obter conjuntos de dados. Além disso, explorar bancos de dados abertos e iniciar campanhas de coleta de dados através de plataformas colaborativas. Para garantir a qualidade dos dados, será feito um processo de curadoria manual antes de utilizar as imagens e descrições no treinamento do sistema de IA.</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>Reconhecimento incorreto de espécies ou baixa acurácia</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Resposta: Implementar um ciclo contínuo de testes durante o desenvolvimento com diferentes bases de dados, além de usar técnicas de cross-validation para aumentar a precisão dos modelos. Será realizada uma análise detalhada de erros para ajustar os parâmetros e melhorar o desempenho. Também será avaliada a necessidade de ajustar ou trocar os algoritmos utilizados, caso não atinjam o nível de acurácia desejado.</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>Custos elevados com armazenamento de dados em nuvem</td>
+        <td>Média</td>
+        <td>Médio</td>
+        <td>Resposta: Utilizar servidores escaláveis que permitam ajuste automático de capacidade, para que os recursos aumentem ou diminuam conforme a demanda. Ferramentas de monitoramento de uso de nuvem serão empregadas para garantir a otimização de custos. Além disso, estratégias de compressão e limpeza periódica de dados antigos serão implementadas para reduzir o espaço de armazenamento.</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>Falhas de integração com APIs ou sistemas externos</td>
+        <td>Baixa</td>
+        <td>Médio</td>
+        <td>Resposta: Testes de compatibilidade serão realizados em fases iniciais de desenvolvimento. Documentação clara e detalhada sobre os requisitos e parâmetros das APIs será elaborada. Em caso de falhas, será montada uma equipe de suporte técnico para intervenções rápidas. Alternativas a APIs críticas também serão identificadas como plano de contingência.</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>Atrasos no cronograma devido a problemas técnicos</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Resposta: A metodologia ágil adotada com sprints curtos permitirá ajustes e revisões periódicas dos prazos. As revisões técnicas de cada sprint incluirão a reavaliação do cronograma. Em caso de atrasos, serão priorizadas as funcionalidades essenciais e ajustes no cronograma serão comunicados aos stakeholders.</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>Resistência de stakeholders na adoção da tecnologia</td>
+        <td>Baixa</td>
+        <td>Médio</td>
+        <td>Resposta: Para mitigar este risco, serão realizados workshops, demonstrações e treinamentos detalhados com os stakeholders durante e após a fase de desenvolvimento. Isso garantirá que compreendam os benefícios do sistema e se sintam confortáveis com a implementação.</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>Problemas na infraestrutura local para desenvolvimento</td>
+        <td>Média</td>
+        <td>Médio</td>
+        <td>Resposta: A equipe investirá em infraestrutura mínima adequada para o desenvolvimento inicial e fará uso de ambientes em nuvem para atividades que exijam mais recursos. Manutenções regulares e backup de sistemas serão realizados para evitar falhas técnicas.</td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>Problemas de segurança e privacidade no armazenamento de dados sensíveis</td>
+        <td>Baixa</td>
+        <td>Alto</td>
+        <td>Resposta: Protocolos de segurança serão rigorosamente implementados, incluindo criptografia de dados armazenados e trafegados. Políticas de segurança serão revisadas e reforçadas continuamente. Será feita auditoria de segurança interna para identificar e corrigir possíveis vulnerabilidades.</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>Falta de especialistas técnicos disponíveis para suporte e consultoria</td>
+        <td>Média</td>
+        <td>Alto</td>
+        <td>Resposta: Deste o início do projeto, será formada uma rede de contatos com especialistas e consultores externos para garantir o acesso aos recursos técnicos necessários em caso de necessidade. Contratos com consultores técnicos estarão disponíveis em caso de emergência.</td>
+    </tr>
+</table>
+
+<br><br>
 
 ## Relatório de Monitoramento de Riscos<br><br>
 ![Relatório Monitoramento de Riscos](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/RelMonitRisco2.png)<br><br>
