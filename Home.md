@@ -161,4 +161,6 @@ As tarefas serão distribuídas e acompanhadas através do Trello. Cada sprint s
 João Benini e Gabriel usarão o GitHub para controle de versão e revisões de código. As revisões de código serão feitas em conjunto, garantindo que o trabalho de desenvolvimento da interface e dos algoritmos estejam sempre alinhados.<br>
 
 ### Feedback dos Stakeholders:<br>
-O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br>
+O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br><br>
+
+## Atualização da Tabela de Risco<br><br>
