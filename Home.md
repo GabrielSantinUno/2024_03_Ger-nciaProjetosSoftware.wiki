@@ -2,9 +2,11 @@
 ![Imagem EAP](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/EAP.png)
 
 ## **Project Charter**<br><br>
-### **Projeto:** Desenvolvimento de Inteligência Artificial para Reconhecimento de
+### **Projeto:**
+Desenvolvimento de Inteligência Artificial para Reconhecimento de
 Animais.<br><br>
-### **Objetivo do Projeto:** Desenvolver um sistema de inteligência artificial que,
+### **Objetivo do Projeto:**
+Desenvolver um sistema de inteligência artificial que,
 utilizando técnicas de visão computacional e aprendizado de máquina, seja
 capaz de identificar e classificar animais com base em imagens ou
 características descritas, proporcionando uma solução eficiente para ONGs de
