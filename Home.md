@@ -40,19 +40,19 @@ de custos mensais de R$ 500 a R$ 1.000 para servidores básicos e até
 R$ 5.000 para servidores avançados de grande capacidade.<br>
 • Equipe técnica de suporte ao desenvolvimento e operação do sistema.<br><br>
 ## **Cronograma:**<br>
-### **1. Planejamento e design da IA** (30 dias): Definição de requisitos, escolha
-das tecnologias e arquitetura do sistema.<br>
+### **1. Planejamento e design da IA** (30 dias):
+Definição de requisitos, escolha das tecnologias e arquitetura do sistema.<br>
 ### **2. Desenvolvimento do sistema de reconhecimento** (60 dias):
 Implementação dos algoritmos de IA para reconhecimento e
 classificação de animais.<br>
-### **3. Testes e validação do sistema** (30 dias): Realização de testes com
-imagens e características fornecidas, validação da acurácia e ajustes no
+### **3. Testes e validação do sistema** (30 dias):
+Realização de testes com imagens e características fornecidas, validação da acurácia e ajustes no
 sistema.<br>
-### **4. Desenvolvimento da interface gráfica** (45 dias): Criação de uma
-interface amigável para facilitar o uso do sistema por ONGs e centros de
+### **4. Desenvolvimento da interface gráfica** (45 dias):
+Criação de uma interface amigável para facilitar o uso do sistema por ONGs e centros de
 pesquisa.<br>
-### **5. Integração e entrega final** (20 dias): Integração com servidores em
-nuvem e sistemas externos, finalização da entrega do projeto.<br><br>
+### **5. Integração e entrega final** (20 dias):
+Integração com servidores em nuvem e sistemas externos, finalização da entrega do projeto.<br><br>
 ## **Riscos Iniciais:**<br>
 • Possíveis dificuldades em obter conjuntos de dados suficientemente
 amplos e precisos para treinamento da IA.<br>
@@ -62,7 +62,8 @@ presença em imagens disponíveis.<br>
 de testes e armazenamento de grande volume de dados.<br>
 • Problemas de compatibilidade com sistemas externos durante a fase de
 integração.<br><br>
-## **Metodologia:** O projeto seguirá uma abordagem ágil, permitindo ajustes
+## **Metodologia:**
+O projeto seguirá uma abordagem ágil, permitindo ajustes
 contínuos e melhorias conforme o desenvolvimento avança. A metodologia será
 baseada em sprints curtos, com entregas incrementais de funcionalidades,
 usando ferramentas de colaboração como o Trello para o gerenciamento de
@@ -70,94 +71,94 @@ tarefas e GitHub para controle de versão. Revisões constantes serão
 realizadas junto aos stakeholders, garantindo alinhamento com as
 necessidades das ONGs e centros de pesquisa.<br><br>
 
-**Tabela para Gerenciamento de Riscos**<br>
+## **Tabela para Gerenciamento de Riscos**<br>
 ![Tabela Gerenciamento de Risco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/TabelaGerRisco.png)<br><br>
 
-1. Estimativa Inicial de Custos:<br><br>
+## 1. Estimativa Inicial de Custos:<br><br>
 
-Servidores em nuvem:<br>
+### Servidores em nuvem:<br>
 Armazenamento de dados e processamento da IA.<br>
 Custo estimado: R$ 500 a R$ 1.000/mês (básico) ou até R$ 5.000/mês (avançado).<br><br>
 
-Ferramentas de desenvolvimento:<br>
+### Ferramentas de desenvolvimento:<br>
 Uso de Lucidchart, Planilhas Google e software de IA.<br>
 Sem custos adicionais significativos (já incluído no ambiente institucional).<br><br>
 
-Infraestrutura:<br>
+### Infraestrutura:<br>
 Computadores e rede para desenvolvimento e testes.<br>
 Custo estimado: R$ 1.500 a R$ 3.000 (compra/manutenção de equipamentos).<br><br>
 
-Equipe técnica:<br>
+### Equipe técnica:<br>
 Suporte ao desenvolvimento e operação.<br>
 Custo estimado: R$ 2.000 a R$ 5.000.<br><br>
 
-Custos de integração com APIs:<br>
+### Custos de integração com APIs:<br>
 Desenvolvimento de integrações com sistemas externos.<br>
 Custo estimado: R$ 500 a R$ 2.000 (caso haja necessidade de APIs pagas).<br><br>
 
-Treinamento e workshops:<br>
+### Treinamento e workshops:<br>
 Capacitação dos usuários e stakeholders.<br>
 Custo estimado: R$ 1.000 (eventuais treinamentos).<br><br>
 
-Segurança e privacidade de dados:<br>
+### Segurança e privacidade de dados:<br>
 Implementação de protocolos de segurança e criptografia.<br>
 Custo estimado: R$ 500 a R$ 1.500 (soluções de segurança).<br><br>
 
-Total estimado de custos:<br><br>
+## Total estimado de custos:<br><br>
 
 Cenário Básico: R$ 5.000 a R$ 10.000 (por projeto).<br>
 Cenário Avançado: R$ 12.000 a R$ 15.000 (com servidores avançados e maior necessidade de integração).<br><br>
 
-2. Distribuição por Fase do Projeto:<br><br>
+## 2. Distribuição por Fase do Projeto:<br><br>
 
-Planejamento e Design (30 dias):<br>
+### Planejamento e Design (30 dias):<br>
 Custo estimado: R$ 1.000 (infraestrutura e ferramentas).<br><br>
 
-Desenvolvimento do Sistema de Reconhecimento (60 dias):<br>
+### Desenvolvimento do Sistema de Reconhecimento (60 dias):<br>
 Custo estimado: R$ 4.000 a R$ 6.000 (servidores e equipe técnica).<br><br>
 
-Testes e Validação (30 dias):<br>
+### Testes e Validação (30 dias):<br>
 Custo estimado: R$ 1.000 a R$ 2.000 (testes e ajustes técnicos).<br><br>
 
-Desenvolvimento da Interface (45 dias):<br>
+### Desenvolvimento da Interface (45 dias):<br>
 Custo estimado: R$ 1.000 a R$ 2.000 (ferramentas e equipe técnica).<br><br>
 
-Integração e Entrega Final (20 dias):<br>
+### Integração e Entrega Final (20 dias):<br>
 Custo estimado: R$ 2.000 a R$ 3.000 (servidores e integração de APIs).<br><br>
 
-3. Revisão e Monitoramento:<br><br>
+## 3. Revisão e Monitoramento:<br><br>
 
 A cada sprint (período de 2 a 4 semanas), o progresso será revisado e os custos comparados com o orçamento previsto. Ajustes serão realizados conforme necessário, priorizando o uso eficiente dos recursos em nuvem e otimizando o desenvolvimento da IA.<br><br>
 
-Organograma da Equipe<br><br>
-Gabriel de Vargas Santin<br>
+## Organograma da Equipe<br><br>
+### Gabriel de Vargas Santin<br>
 
 Função: Líder de Projeto e Desenvolvedor<br>
 Responsabilidades: Coordenação geral do projeto, desenvolvimento da IA, definição da arquitetura do sistema, implementação dos algoritmos de reconhecimento de animais e supervisão da equipe técnica.<br><br>
-João Benini<br>
+### João Benini<br>
 
 Função: Desenvolvedor de Interface e Suporte Técnico<br>
 Responsabilidades: Desenvolvimento da interface gráfica do sistema, integração do front-end com os algoritmos de IA, testes de usabilidade, e apoio técnico nas tarefas de integração e configuração.<br><br>
-Equipe Técnica de Suporte<br>
+### Equipe Técnica de Suporte<br>
 
 Função: Suporte Técnico e Operacional<br>
 Responsabilidades: Manutenção e suporte técnico de infraestrutura, configuração de servidores, integração com APIs e sistemas externos, e apoio no desenvolvimento do sistema.<br><br>
 
-Estratégia de Comunicação no Wiki<br><br>
-Plataforma Principal:<br>
+## Estratégia de Comunicação no Wiki<br><br>
+### Plataforma Principal:<br>
 A comunicação e a documentação serão gerenciadas via Wiki e outras ferramentas colaborativas (e.g., Trello, GitHub). O Wiki centralizará todas as informações sobre o projeto, incluindo cronograma, tarefas, relatórios de progresso e documentação técnica.<br>
 
-Reuniões Semanais:<br>
+### Reuniões Semanais:<br>
 Serão realizadas reuniões semanais (presenciais ou via videoconferência) para discussão de progresso, desafios e próximos passos. Gabriel será o responsável por convocar e liderar as reuniões.<br>
 
-Relatórios de Progresso:<br>
+### Relatórios de Progresso:<br>
 Cada membro da equipe deve publicar um relatório semanal no Wiki, detalhando as tarefas completadas, desafios encontrados e as próximas atividades.<br>
 
-Gestão de Tarefas:<br>
+### Gestão de Tarefas:<br>
 As tarefas serão distribuídas e acompanhadas através do Trello. Cada sprint será documentado no Wiki com um resumo das atividades desenvolvidas e entregas realizadas.<br>
 
-Revisões de Código:<br>
+### Revisões de Código:<br>
 João Benini e Gabriel usarão o GitHub para controle de versão e revisões de código. As revisões de código serão feitas em conjunto, garantindo que o trabalho de desenvolvimento da interface e dos algoritmos estejam sempre alinhados.<br>
 
-Feedback dos Stakeholders:<br>
+### Feedback dos Stakeholders:<br>
 O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br>
