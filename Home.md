@@ -69,5 +69,5 @@ realizadas junto aos stakeholders, garantindo alinhamento com as
 necessidades das ONGs e centros de pesquisa.
 
 **Tabela para Gerenciamento de Riscos**
-
+![Tabela Gerenciamento de Risco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/TabelaGerRisco.png)
 
