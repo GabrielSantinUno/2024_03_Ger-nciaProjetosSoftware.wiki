@@ -69,5 +69,60 @@ realizadas junto aos stakeholders, garantindo alinhamento com as
 necessidades das ONGs e centros de pesquisa.<br><br>
 
 **Tabela para Gerenciamento de Riscos**<br>
-![Tabela Gerenciamento de Risco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/TabelaGerRisco.png)
+![Tabela Gerenciamento de Risco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/TabelaGerRisco.png)<br><br>
 
+1. Estimativa Inicial de Custos:<br><br>
+
+Servidores em nuvem:<br>
+Armazenamento de dados e processamento da IA.<br>
+Custo estimado: R$ 500 a R$ 1.000/mês (básico) ou até R$ 5.000/mês (avançado).<br><br>
+
+Ferramentas de desenvolvimento:<br>
+Uso de Lucidchart, Planilhas Google e software de IA.<br>
+Sem custos adicionais significativos (já incluído no ambiente institucional).<br><br>
+
+Infraestrutura:<br>
+Computadores e rede para desenvolvimento e testes.<br>
+Custo estimado: R$ 1.500 a R$ 3.000 (compra/manutenção de equipamentos).<br><br>
+
+Equipe técnica:<br>
+Suporte ao desenvolvimento e operação.<br>
+Custo estimado: R$ 2.000 a R$ 5.000.<br><br>
+
+Custos de integração com APIs:<br>
+Desenvolvimento de integrações com sistemas externos.<br>
+Custo estimado: R$ 500 a R$ 2.000 (caso haja necessidade de APIs pagas).<br><br>
+
+Treinamento e workshops:<br>
+Capacitação dos usuários e stakeholders.<br>
+Custo estimado: R$ 1.000 (eventuais treinamentos).<br><br>
+
+Segurança e privacidade de dados:<br>
+Implementação de protocolos de segurança e criptografia.<br>
+Custo estimado: R$ 500 a R$ 1.500 (soluções de segurança).<br><br>
+
+Total estimado de custos:<br><br>
+
+Cenário Básico: R$ 5.000 a R$ 10.000 (por projeto).<br>
+Cenário Avançado: R$ 12.000 a R$ 15.000 (com servidores avançados e maior necessidade de integração).<br><br>
+
+2. Distribuição por Fase do Projeto:<br><br>
+
+Planejamento e Design (30 dias):<br>
+Custo estimado: R$ 1.000 (infraestrutura e ferramentas).<br><br>
+
+Desenvolvimento do Sistema de Reconhecimento (60 dias):<br>
+Custo estimado: R$ 4.000 a R$ 6.000 (servidores e equipe técnica).<br><br>
+
+Testes e Validação (30 dias):<br>
+Custo estimado: R$ 1.000 a R$ 2.000 (testes e ajustes técnicos).<br><br>
+
+Desenvolvimento da Interface (45 dias):<br>
+Custo estimado: R$ 1.000 a R$ 2.000 (ferramentas e equipe técnica).<br><br>
+
+Integração e Entrega Final (20 dias):<br>
+Custo estimado: R$ 2.000 a R$ 3.000 (servidores e integração de APIs).<br><br>
+
+4. Revisão e Monitoramento:<br><br>
+
+A cada sprint (período de 2 a 4 semanas), o progresso será revisado e os custos comparados com o orçamento previsto. Ajustes serão realizados conforme necessário, priorizando o uso eficiente dos recursos em nuvem e otimizando o desenvolvimento da IA.<br><br>
