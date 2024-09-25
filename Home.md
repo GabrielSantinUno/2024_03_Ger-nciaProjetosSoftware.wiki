@@ -1,4 +1,4 @@
-# **EAP/WBS**<br>
+## **EAP/WBS**<br>
 ![Imagem EAP](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/EAP.png)
 
 **Project Charter**<br><br>
