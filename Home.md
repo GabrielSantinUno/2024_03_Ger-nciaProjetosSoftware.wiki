@@ -1,7 +1,7 @@
-**EAP/WBS**
+**EAP/WBS**<br>
 ![Imagem EAP](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/EAP.png)
 
-**Project Charter**
+**Project Charter**<br>
 **Projeto:** Desenvolvimento de Inteligência Artificial para Reconhecimento de
 Animais
 **Objetivo do Projeto:** Desenvolver um sistema de inteligência artificial que,
