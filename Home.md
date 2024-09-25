@@ -164,3 +164,4 @@ João Benini e Gabriel usarão o GitHub para controle de versão e revisões de 
 O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br><br>
 
 ## Atualização da Tabela de Risco<br><br>
+![AtzTabRisco](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/AtzTabRisco.png)<br><br>
