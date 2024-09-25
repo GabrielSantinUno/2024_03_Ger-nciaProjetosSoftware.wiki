@@ -126,3 +126,36 @@ Custo estimado: R$ 2.000 a R$ 3.000 (servidores e integração de APIs).<br><br>
 3. Revisão e Monitoramento:<br><br>
 
 A cada sprint (período de 2 a 4 semanas), o progresso será revisado e os custos comparados com o orçamento previsto. Ajustes serão realizados conforme necessário, priorizando o uso eficiente dos recursos em nuvem e otimizando o desenvolvimento da IA.<br><br>
+
+Organograma da Equipe<br><br>
+Gabriel de Vargas Santin<br>
+
+Função: Líder de Projeto e Desenvolvedor<br>
+Responsabilidades: Coordenação geral do projeto, desenvolvimento da IA, definição da arquitetura do sistema, implementação dos algoritmos de reconhecimento de animais e supervisão da equipe técnica.<br><br>
+João Benini<br>
+
+Função: Desenvolvedor de Interface e Suporte Técnico<br>
+Responsabilidades: Desenvolvimento da interface gráfica do sistema, integração do front-end com os algoritmos de IA, testes de usabilidade, e apoio técnico nas tarefas de integração e configuração.<br><br>
+Equipe Técnica de Suporte<br>
+
+Função: Suporte Técnico e Operacional<br>
+Responsabilidades: Manutenção e suporte técnico de infraestrutura, configuração de servidores, integração com APIs e sistemas externos, e apoio no desenvolvimento do sistema.<br><br>
+
+Estratégia de Comunicação no Wiki<br><br>
+Plataforma Principal:<br>
+A comunicação e a documentação serão gerenciadas via Wiki e outras ferramentas colaborativas (e.g., Trello, GitHub). O Wiki centralizará todas as informações sobre o projeto, incluindo cronograma, tarefas, relatórios de progresso e documentação técnica.<br>
+
+Reuniões Semanais:<br>
+Serão realizadas reuniões semanais (presenciais ou via videoconferência) para discussão de progresso, desafios e próximos passos. Gabriel será o responsável por convocar e liderar as reuniões.<br>
+
+Relatórios de Progresso:<br>
+Cada membro da equipe deve publicar um relatório semanal no Wiki, detalhando as tarefas completadas, desafios encontrados e as próximas atividades.<br>
+
+Gestão de Tarefas:<br>
+As tarefas serão distribuídas e acompanhadas através do Trello. Cada sprint será documentado no Wiki com um resumo das atividades desenvolvidas e entregas realizadas.<br>
+
+Revisões de Código:<br>
+João Benini e Gabriel usarão o GitHub para controle de versão e revisões de código. As revisões de código serão feitas em conjunto, garantindo que o trabalho de desenvolvimento da interface e dos algoritmos estejam sempre alinhados.<br>
+
+Feedback dos Stakeholders:<br>
+O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki para orientar ajustes no projeto. Sessões de demonstração do progresso serão realizadas ao final de cada sprint para garantir o alinhamento com os objetivos.<br>
