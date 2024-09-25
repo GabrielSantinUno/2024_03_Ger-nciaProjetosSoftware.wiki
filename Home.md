@@ -384,7 +384,96 @@ O feedback das ONGs, zoológicos e centros de pesquisa será documentado no Wiki
 <br><br>
 
 ## Relatório de Monitoramento de Riscos<br><br>
-![Relatório Monitoramento de Riscos](https://github.com/radamesp7/2024_03_Ger-nciaProjetosSoftware/blob/main/RelMonitRisco2.png)<br><br>
+
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Risco</th>
+      <th>Status</th>
+      <th>Ações Tomadas</th>
+      <th>Próximos Passos</th>
+      <th>Responsável</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Dificuldade em obter dados de qualidade</td>
+      <td>Mitigado</td>
+      <td>Parcerias estabelecidas com 3 ONGs e zoológicos.</td>
+      <td>Continuar coleta de dados e curadoria.</td>
+      <td>Gabriel de Vargas Santin</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Reconhecimento incorreto de espécies ou baixa acurácia</td>
+      <td>Em monitoramento</td>
+      <td>Implementados testes com 3 bases de dados.</td>
+      <td>Revisão dos parâmetros e ajuste de algoritmo.</td>
+      <td>João Benini</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Custos elevados com armazenamento de dados em nuvem</td>
+      <td>Em progresso</td>
+      <td>Ajustes na escalabilidade dos servidores.</td>
+      <td>Monitorar uso de dados e otimizar armazenamento.</td>
+      <td>Equipe Técnica</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Falhas de integração com APIs ou sistemas externos</td>
+      <td>Sem ocorrências</td>
+      <td>Documentação de integração completa.</td>
+      <td>Testes periódicos de integração.</td>
+      <td>João Benini</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>Atrasos no cronograma devido a problemas técnicos</td>
+      <td>Em monitoramento</td>
+      <td>Sprints revisados e prazos ajustados.</td>
+      <td>Acompanhamento de progresso.</td>
+      <td>Gabriel de Vargas Santin</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>Resistência de stakeholders na adoção da tecnologia</td>
+      <td>Sem ocorrências</td>
+      <td>Workshops realizados com stakeholders.</td>
+      <td>Continuar suporte e treinamentos.</td>
+      <td>Gabriel de Vargas Santin</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>Problemas na infraestrutura local para desenvolvimento</td>
+      <td>Em progresso</td>
+      <td>Infraestrutura mínima adquirida.</td>
+      <td>Verificar possibilidade de novos upgrades.</td>
+      <td>Equipe Técnica</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>Problemas de segurança e privacidade no armazenamento de dados</td>
+      <td>Em monitoramento</td>
+      <td>Implementados protocolos de criptografia.</td>
+      <td>Auditoria de segurança agendada.</td>
+      <td>Equipe Técnica</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>Falta de especialistas técnicos disponíveis</td>
+      <td>Em progresso</td>
+      <td>Rede de consultores formada.</td>
+      <td>Manter contatos ativos e suporte disponível.</td>
+      <td>Gabriel de Vargas Santin</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<br><br>
 
 ## Documento de Gerenciamento de Aquisições<br><br>
 ### Objetivo
