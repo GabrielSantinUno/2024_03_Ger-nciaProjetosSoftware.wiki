@@ -498,27 +498,27 @@ Decisão: Seleção final do fornecedor com base na melhor proposta (custo, qual
 O projeto focou no desenvolvimento de uma inteligência artificial capaz de identificar e classificar diferentes espécies de animais com base em imagens ou características descritas. A solução foi desenvolvida com o intuito de ser utilizada por ONG's de proteção animal, zoológicos e centros de pesquisa. O projeto incluiu desde o planejamento do escopo, desenolvimento de algoritmos, coleta de dados, até a implementação de uma interface gráfica amigável.<br><br>
 
 ### Lições<br><br>
-1 - Qualidade dos Dados: A coleta de dados de alta qualidade (imagens e descrições) foi crítica para o sucesso do projeto. Estabelecer parcerias com ONGs e zoológicos ajudou a garantir a disponibilidade de dados relevantes.<br>
+1 - Qualidade dos Dados: A coleta de dados de alta qualidade (imagens e descrições) foi crítica para o sucesso do projeto. Estabelecer parcerias com ONGs e zoológicos ajudou a garantir a disponibilidade de dados relevantes.<br><br>
 
-2- Desafios Técnicos: O desenvolvimento dos algoritmos enfrentou dificuldades na identificação precisa de espécies menos comuns, sendo necessário realizar ajustes frequentes no modelo de IA para melhorar a acurácia.<br>
+2- Desafios Técnicos: O desenvolvimento dos algoritmos enfrentou dificuldades na identificação precisa de espécies menos comuns, sendo necessário realizar ajustes frequentes no modelo de IA para melhorar a acurácia.<br><br>
 
-3- Escalabilidade da Infraestrutura: A utilização de servidores escaláveis em nuvem permitiu uma melhor gestão de custos, ajustando a capacidade conforme a demanda do projeto.<br>
+3- Escalabilidade da Infraestrutura: A utilização de servidores escaláveis em nuvem permitiu uma melhor gestão de custos, ajustando a capacidade conforme a demanda do projeto.<br><br>
 
-4 - Gestão de Riscos: A metodologia ágil foi eficaz na identificação e mitigação de riscos, como falhas de integração com APIs e atrasos no cronograma. A revisão contínua do progresso e a flexibilidade no ajuste dos prazos foram essenciais.<br>
+4 - Gestão de Riscos: A metodologia ágil foi eficaz na identificação e mitigação de riscos, como falhas de integração com APIs e atrasos no cronograma. A revisão contínua do progresso e a flexibilidade no ajuste dos prazos foram essenciais.<br><br>
 
 5 - Integração e Suporte Técnico: A integração com sistemas externos foi concluída sem maiores problemas devido à documentação clara e detalhada, o que facilitou a implementação de APIs e garantiu a interoperabilidade do sistema.<br><br>
 
 ### Ideias Futuras<br><br>
-Aumentar o investimento em coleta de dados para melhorar a precisão do modelo em reconhecer espécies raras.<br>
-Implementar estratégias de automação para aumentar a eficiência no processamento de grandes volumes de dados.<br>
+Aumentar o investimento em coleta de dados para melhorar a precisão do modelo em reconhecer espécies raras.<br><br>
+Implementar estratégias de automação para aumentar a eficiência no processamento de grandes volumes de dados.<br><br>
 Expandir o sistema para permitir o uso por outras organizações internacionais, garantindo maior abrangência e utilidade.<br><br>
 
 ## Fechamento de Contratos e Liberações Finais<br><br>
-### Revisão e Encerramento de Contratos<br><br>
-Fornecedores de Dados: As parcerias estabelecidas com ONGs e zoológicos foram bem-sucedidas. Não há necessidade de extensão contratual, já que os dados coletados foram suficientes para o desenvolvimento e teste do sistema.<br>
-Servidores em Nuvem: O contrato com o provedor de serviços de nuvem foi finalizado. A escalabilidade proporcionada foi essencial, e o sistema agora pode operar em um servidor básico para uso contínuo pelos stakeholders.<br>
+### Revisão e Encerramento de Contratos<br><br><br>
+Fornecedores de Dados: As parcerias estabelecidas com ONGs e zoológicos foram bem-sucedidas. Não há necessidade de extensão contratual, já que os dados coletados foram suficientes para o desenvolvimento e teste do sistema.<br><br>
+Servidores em Nuvem: O contrato com o provedor de serviços de nuvem foi finalizado. A escalabilidade proporcionada foi essencial, e o sistema agora pode operar em um servidor básico para uso contínuo pelos stakeholders.<br><br>
 APIs Externas: A integração com APIs externas foi finalizada sem a necessidade de contratos adicionais. Caso haja expansão futura, novos acordos poderão ser considerados.<br><br>
 
 ### Liberações Finais<br><br>
-Entrega do Sistema: O sistema foi entregue conforme o cronograma para as ONGs, zoológicos e centros de pesquisa. A fase de integração foi concluída com sucesso, garantindo a usabilidade e disponibilidade das funcionalidades.<br>
-Suporte Técnico: A equipe técnica foi desmobilizada, mas uma rede de suporte foi deixada em standby para eventuais consultas futuras, caso surjam necessidades específicas ou ajustes técnicos.<br>
+Entrega do Sistema: O sistema foi entregue conforme o cronograma para as ONGs, zoológicos e centros de pesquisa. A fase de integração foi concluída com sucesso, garantindo a usabilidade e disponibilidade das funcionalidades.<br><br>
+Suporte Técnico: A equipe técnica foi desmobilizada, mas uma rede de suporte foi deixada em standby para eventuais consultas futuras, caso surjam necessidades específicas ou ajustes técnicos.
